@@ -4,7 +4,11 @@
   --white: #FFFFFF;
   --heading: #2B2B2B;
   --body: #5E5E5E;
-  --accent: #556B4F;
+  --accent: #64745A;
+  --button-primary: #697A5F;
+  --button-primary-hover: #5E6D55;
+  --button-secondary: #A8B5A0;
+  --button-secondary-hover: #94A58A;
 }
 
 * { box-sizing: border-box; }
@@ -53,15 +57,15 @@ h2 em { color: var(--accent); font-weight: 500; }
 .site-header nav a::after { position: absolute; right: 0; bottom: 19px; left: 0; height: 1px; background: var(--heading); content: ""; opacity: 0; transform: scaleX(.55); transition: opacity .2s ease, transform .2s ease; }
 .site-header nav a:hover::after, .site-header nav .active::after { opacity: 1; transform: scaleX(1); }
 
-.button { display: inline-flex; align-items: center; justify-content: center; gap: 18px; min-height: 50px; padding: 14px 25px; border: 1px solid var(--accent); background: var(--accent); color: var(--white); font-size: 10px; font-weight: 600; letter-spacing: .14em; line-height: 1.2; text-align: center; text-transform: uppercase; transition: background .2s ease, border-color .2s ease, color .2s ease; }
-.button:hover { border-color: var(--heading); background: var(--heading); }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 18px; min-height: 50px; padding: 14px 25px; border: 1px solid var(--button-primary); background: var(--button-primary); color: var(--white); font-size: 10px; font-weight: 600; letter-spacing: .14em; line-height: 1.2; text-align: center; text-transform: uppercase; transition: background .2s ease, border-color .2s ease, color .2s ease; }
+.button:hover { border-color: var(--button-primary-hover); background: var(--button-primary-hover); }
 .button span { font-size: 17px; line-height: 1; }
 .button-small { min-height: 46px; padding: 13px 22px; white-space: nowrap; }
-.button-outline { border-color: var(--heading); background: transparent; color: var(--heading); }
-.button-outline:hover { border-color: var(--heading); background: var(--heading); color: var(--white); }
+.button-outline { border-color: var(--button-secondary); background: var(--button-secondary); color: var(--heading); }
+.button-outline:hover { border-color: var(--button-secondary-hover); background: var(--button-secondary-hover); color: var(--heading); }
 .menu-toggle { display: none; }
 
-.eyebrow { margin: 0 0 14px; color: var(--heading); font-size: 10px; font-weight: 600; letter-spacing: .15em; line-height: 1.4; text-transform: uppercase; }
+.eyebrow { margin: 0 0 14px; color: var(--accent); font-size: 10px; font-weight: 600; letter-spacing: .15em; line-height: 1.4; text-transform: uppercase; }
 .rule { display: block; width: 47px; margin: 25px 0; border-top: 2px solid var(--accent); }
 
 .careers-hero { min-height: 365px; padding: clamp(46px, 5.7vw, 90px) clamp(24px, 7.2vw, 118px) clamp(44px, 5.5vw, 88px); background: var(--background); }
@@ -93,6 +97,7 @@ h2 em { color: var(--accent); font-weight: 500; }
 .apply-cta h2 { font-size: clamp(2.3rem, 3.55vw, 4rem); }
 .apply-cta .rule { margin: 25px auto 18px; }
 .apply-cta > div { display: flex; align-items: center; justify-content: center; gap: 36px; }
+.apply-cta h2 em { color: var(--heading); }
 .apply-cta > div > span { color: var(--heading); font-family: "Cormorant Garamond", serif; font-size: 1.3rem; }
 .text-link { color: var(--heading); font-size: 11px; font-weight: 600; letter-spacing: .12em; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 4px; text-transform: uppercase; }
 .text-link:hover { color: var(--accent); }

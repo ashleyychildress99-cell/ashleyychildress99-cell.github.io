@@ -40,18 +40,20 @@ textarea:focus-visible {
 }
 
 footer a:focus-visible,
-.cta a:focus-visible,
-.cta button:focus-visible,
 .experience a:focus-visible,
 .experience button:focus-visible,
-.quote-section a:focus-visible,
-.quote-section button:focus-visible {
+.quote-section a:focus-visible {
   outline-color: #FFFFFF;
 }
 
-/* White provides a 5.83:1 focus indicator on solid sage controls. */
-.button:not(.button-light):not(.button-outline):focus-visible,
+/* Buttons on light backgrounds use the sage focus treatment. */
+.button:focus-visible,
 .header-quote:focus-visible,
 .button-primary:focus-visible {
-  outline-color: #FFFFFF;
+  outline: 3px solid #64745A;
+  outline-offset: 2px;
+}
+
+.cta .button:focus-visible {
+  outline-color: #2B2B2B;
 }

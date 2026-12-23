@@ -4,7 +4,11 @@
   --white: #FFFFFF;
   --heading: #2B2B2B;
   --body: #5E5E5E;
-  --accent: #556B4F;
+  --accent: #64745A;
+  --button-primary: #697A5F;
+  --button-primary-hover: #5E6D55;
+  --button-secondary: #A8B5A0;
+  --button-secondary-hover: #94A58A;
 }
 
 * { box-sizing: border-box; }
@@ -37,7 +41,7 @@ h2 { font-size: clamp(2.5rem, 3.8vw, 4.6rem); letter-spacing: -.045em; }
 h3 { font-size: 1.25rem; letter-spacing: -.018em; }
 
 h1 em,
-h2 em { font-weight: 500; }
+h2 em { color: var(--accent); font-weight: 500; }
 
 .site-header {
   position: relative;
@@ -121,8 +125,8 @@ h2 em { font-weight: 500; }
   justify-content: center;
   min-height: 50px;
   padding: 14px 25px;
-  border: 1px solid var(--accent);
-  background: var(--accent);
+  border: 1px solid var(--button-primary);
+  background: var(--button-primary);
   color: var(--white);
   font-size: 10px;
   font-weight: 600;
@@ -134,8 +138,8 @@ h2 em { font-weight: 500; }
 }
 
 .button:hover {
-  border-color: var(--heading);
-  background: var(--heading);
+  border-color: var(--button-primary-hover);
+  background: var(--button-primary-hover);
 }
 
 .button-small {
@@ -161,7 +165,7 @@ h2 em { font-weight: 500; }
 .hero-image { object-fit: cover; object-position: center; }
 
 .hero-shade {
-  background: linear-gradient(90deg, rgb(248 247 242 / .98) 0%, rgb(248 247 242 / .91) 31%, rgb(248 247 242 / .38) 57%, rgb(248 247 242 / 0) 76%);
+  background: linear-gradient(90deg, rgb(248 247 242 / .98) 0%, rgb(248 247 242 / .98) 45%, rgb(248 247 242 / .38) 67%, rgb(248 247 242 / 0) 80%);
 }
 
 .hero-copy {
@@ -176,7 +180,7 @@ h2 em { font-weight: 500; }
 .hero-copy p {
   max-width: 375px;
   margin: 33px 0 27px;
-  color: var(--heading);
+  color: var(--body);
   font-size: clamp(14px, 1.25vw, 17px);
   line-height: 1.55;
 }
@@ -194,7 +198,7 @@ h2 em { font-weight: 500; }
 
 .eyebrow {
   margin: 0 0 14px;
-  color: var(--heading);
+  color: var(--accent);
   font-size: 10px;
   font-weight: 600;
   letter-spacing: .15em;
@@ -240,6 +244,7 @@ h2 em { font-weight: 500; }
 .value-grid p { margin: 0; font-size: 12px; line-height: 1.6; }
 
 .editorial-section { display: grid; grid-template-columns: 1fr 1fr; background: var(--secondary); }
+.editorial-section .eyebrow, .editorial-section .service-card:hover h3 { color: var(--heading); }
 
 .editorial-section > img { width: 100%; height: clamp(380px, 38vw, 500px); object-fit: cover; object-position: center; }
 
@@ -286,17 +291,17 @@ h2 em { font-weight: 500; }
   gap: clamp(20px, 2.8vw, 42px);
   min-height: 88px;
   padding: 18px clamp(24px, 9vw, 150px);
-  background: var(--accent);
-  color: var(--white);
+  background: var(--button-secondary);
+  color: var(--heading);
 }
 
-.cta h2 { color: var(--white); font-size: clamp(2rem, 3vw, 3.6rem); }
-.cta p { margin: 4px 0 0; font-size: 12px; }
+.cta h2 { color: var(--heading); font-size: clamp(2rem, 3vw, 3.6rem); }
+.cta p { margin: 4px 0 0; color: var(--heading); font-size: 12px; }
 
-.cta-icon { width: 42px; height: 42px; fill: none; stroke: var(--white); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.25; }
+.cta-icon { width: 42px; height: 42px; fill: none; stroke: var(--heading); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.25; }
 
-.button-outline { border-color: var(--white); background: transparent; min-width: 204px; }
-.button-outline:hover { border-color: var(--heading); background: var(--heading); }
+.button-outline { border-color: var(--white); background: var(--white); color: var(--accent); min-width: 204px; }
+.button-outline:hover { border-color: var(--white); background: var(--white); color: var(--accent); }
 
 footer {
   display: grid;
@@ -357,7 +362,7 @@ footer small { grid-column: 1 / -1; margin-top: 9px; padding-top: 9px; border-to
   .site-header.open nav a::after { right: auto; bottom: 6px; width: 26px; }
   .hero { min-height: 470px; height: auto; }
   .hero-image { object-position: 63% center; }
-  .hero-shade { background: linear-gradient(90deg, rgb(248 247 242 / .96) 0%, rgb(248 247 242 / .76) 64%, rgb(248 247 242 / .11) 100%); }
+  .hero-shade { background: linear-gradient(90deg, rgb(248 247 242 / .98) 0%, rgb(248 247 242 / .98) 75%, rgb(248 247 242 / .90) 100%); }
   .hero-copy { width: min(495px, calc(100% - 48px)); margin-left: 24px; padding: 32px 0; }
   .hero-copy p { max-width: 330px; margin: 26px 0 25px; }
   .value-section { padding-top: 46px; }
