@@ -4,7 +4,8 @@
   --white: #FFFFFF;
   --heading: #2B2B2B;
   --body: #5E5E5E;
-  --accent: #A8B5A0;
+  --accent: #556B4F;
+  --accent-decorative: #A8B5A0;
 }
 
 * { box-sizing: border-box; }
@@ -79,12 +80,12 @@ h1 em, h2 em { color: var(--accent); font-weight: 500; }
 .industry-grid span { margin-right: 20px; padding: 14px 0; border-bottom: 1px solid var(--accent); color: var(--heading); font-size: 12px; font-weight: 600; }
 
 .experience { padding: 38px 4%; background: var(--heading); color: var(--white); text-align: center; }
-.experience .eyebrow { color: var(--accent); }
+.experience .eyebrow { color: var(--secondary); }
 .experience h2 { margin-bottom: 42px; color: var(--white); }
 .experience-grid { display: grid; grid-template-columns: repeat(6, 1fr); }
-.experience article { border-color: var(--accent); padding: 0 18px; }
+.experience article { border-color: var(--accent-decorative); padding: 0 18px; }
 .experience h3 { color: var(--white); }
-.experience .icon { color: var(--accent); }
+.experience .icon { color: var(--accent-decorative); }
 
 .faq { padding: 40px 6% 46px; background: var(--white); text-align: center; }
 .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 55px; max-width: 1200px; margin: auto; text-align: left; }
@@ -107,15 +108,15 @@ footer .brand-logo { width: 104px; height: 72px; filter: invert(1); transform: s
 footer p { max-width: 250px; margin: 0; line-height: 1.6; }
 footer > div:not(.footer-brand) { display: flex; flex-direction: column; gap: 3px; }
 footer b { color: var(--white); font-size: 11px; margin-bottom: 5px; }
-footer a:hover { color: var(--accent); }
+footer a:hover { color: var(--secondary); }
 footer .social-icon { margin-top: 8px; color: var(--white); font-size: 22px; line-height: 1; }
 .footer-service-area { display: grid; grid-column: 1 / -1; grid-template-columns: minmax(210px, .85fr) minmax(0, 2.15fr); grid-template-areas: "copy neighborhoods"; gap: clamp(30px, 5vw, 84px); margin-top: 10px; padding-top: 20px; border-top: 1px solid rgb(239 233 223 / .14); }
 .footer-service-copy { grid-area: copy; }
 .footer-service-copy h2 { margin: 0 0 10px; color: var(--white); font-family: "Cormorant Garamond", serif; font-size: clamp(1.85rem, 2.4vw, 2.6rem); font-weight: 500; letter-spacing: -.04em; line-height: 1; }
 .footer-service-copy p { max-width: 335px; margin: 0; color: var(--secondary); font-size: 10px; line-height: 1.7; }
-.footer-service-copy .footer-city-list { margin-top: 16px; color: var(--accent); font-size: 9px; font-weight: 600; letter-spacing: .04em; line-height: 1.75; }
+.footer-service-copy .footer-city-list { margin-top: 16px; color: var(--secondary); font-size: 9px; font-weight: 600; letter-spacing: .04em; line-height: 1.75; }
 .footer-service-neighborhoods { display: grid; grid-area: neighborhoods; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px clamp(22px, 3.5vw, 58px); }
-.footer-service-neighborhoods h3 { margin: 0 0 8px; color: var(--accent); font-family: "Montserrat", sans-serif; font-size: 9px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.footer-service-neighborhoods h3 { margin: 0 0 8px; color: var(--secondary); font-family: "Montserrat", sans-serif; font-size: 9px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
 .footer-service-neighborhoods p { margin: 0; color: var(--secondary); font-size: 10px; line-height: 1.8; }
 footer small { grid-column: 1 / -1; margin-top: 12px; color: var(--secondary); text-align: center; }
 
@@ -148,7 +149,8 @@ footer small { grid-column: 1 / -1; margin-top: 12px; color: var(--secondary); t
 @media (max-width: 440px) {
   h1 { font-size: 2.8rem; }
   .benefits, .experience-grid { grid-template-columns: 1fr; }
-  .benefits article, .experience article { border-top: 1px solid var(--accent); border-left: 0; padding-top: 22px; }
+  .benefits article { border-top: 1px solid var(--accent); border-left: 0; padding-top: 22px; }
+  .experience article { border-top: 1px solid var(--accent-decorative); border-left: 0; padding-top: 22px; }
   .benefits article:first-child, .experience article:first-child { border-top: 0; }
   .industry-grid { grid-template-columns: 1fr; }
   footer { grid-template-columns: 1fr; }

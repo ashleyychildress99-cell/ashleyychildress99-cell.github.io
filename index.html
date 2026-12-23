@@ -63,8 +63,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="messaging-widget.css?v=messaging-3" />
+    <link rel="stylesheet" href="accessibility.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="AE Cleaning Co. home">
         <img class="brand-logo" src="ae-cleaning-logo.png" alt="" />
@@ -81,7 +83,7 @@
       <a class="button button-small" href="contact.html">Request a quote</a>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
       <section class="hero" aria-labelledby="hero-heading">
         <img class="hero-image" src="hero-office.png" alt="Modern clean office reception and meeting room" fetchpriority="high" />
         <div class="hero-shade" aria-hidden="true"></div>

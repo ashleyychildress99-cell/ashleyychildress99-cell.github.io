@@ -12,8 +12,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="careers.css" />
     <link rel="stylesheet" href="messaging-widget.css?v=messaging-3" />
+    <link rel="stylesheet" href="accessibility.css" />
   </head>
   <body class="careers-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="AE Cleaning Co. home">
         <img class="brand-logo" src="ae-cleaning-logo.png" alt="" />
@@ -29,7 +31,7 @@
       <a class="button button-small" href="contact.html">Apply today</a>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
       <section class="careers-hero" aria-labelledby="careers-heading">
         <p class="eyebrow">Careers</p>
         <h1 id="careers-heading">Careers</h1>

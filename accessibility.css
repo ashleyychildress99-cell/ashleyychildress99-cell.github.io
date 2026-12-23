@@ -1,0 +1,57 @@
+/* WCAG 2.2 AA interaction and keyboard-navigation helpers. */
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 10000;
+  padding: 12px 16px;
+  background: #556B4F;
+  color: #FFFFFF;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  line-height: 1.2;
+  text-decoration: none;
+  transform: translateY(calc(-100% - 24px));
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  outline: 3px solid #FFFFFF;
+  outline-offset: 3px;
+  transform: translateY(0);
+}
+
+main[id] { scroll-margin-top: 1rem; }
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #1A1A1A;
+  outline-offset: 3px;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #556B4F;
+  outline-offset: 2px;
+}
+
+footer a:focus-visible,
+.cta a:focus-visible,
+.cta button:focus-visible,
+.experience a:focus-visible,
+.experience button:focus-visible,
+.quote-section a:focus-visible,
+.quote-section button:focus-visible {
+  outline-color: #FFFFFF;
+}
+
+/* White provides a 5.83:1 focus indicator on solid sage controls. */
+.button:not(.button-light):not(.button-outline):focus-visible,
+.header-quote:focus-visible,
+.button-primary:focus-visible {
+  outline-color: #FFFFFF;
+}

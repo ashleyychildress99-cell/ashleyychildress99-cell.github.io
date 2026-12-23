@@ -4,7 +4,7 @@
   --white: #FFFFFF;
   --heading: #2B2B2B;
   --body: #5E5E5E;
-  --accent: #A8B5A0;
+  --accent: #556B4F;
 }
 
 * { box-sizing: border-box; }
@@ -68,16 +68,16 @@ footer .brand-logo { width: 112px; height: 78px; filter: invert(1); transform: s
 .footer-brand p { max-width: 225px; margin: 16px 0 0; color: var(--secondary); font-size: 10px; line-height: 1.6; }
 .footer-links, footer address { display: flex; flex-direction: column; align-items: flex-start; gap: 7px; padding-top: 12px; font-style: normal; }
 footer a { transition: color .2s ease; }
-footer a:hover { color: var(--accent); }
+footer a:hover { color: var(--secondary); }
 .socials { display: flex; align-items: center; gap: 19px; align-self: center; color: var(--white); font-size: 17px; font-weight: 600; }
 .socials .social-icon { font-size: 22px; font-weight: 400; }
 .footer-service-area { display: grid; grid-column: 1 / -1; grid-template-columns: minmax(210px, .85fr) minmax(0, 2.15fr); grid-template-areas: "copy neighborhoods"; gap: clamp(30px, 5vw, 84px); margin-top: 10px; padding-top: 20px; border-top: 1px solid rgb(239 233 223 / .14); }
 .footer-service-copy { grid-area: copy; }
 .footer-service-copy h2 { margin: 0 0 10px; color: var(--white); font-family: "Cormorant Garamond", serif; font-size: clamp(1.85rem, 2.4vw, 2.6rem); font-weight: 500; letter-spacing: -.04em; line-height: 1; }
 .footer-service-copy p { max-width: 335px; margin: 0; color: var(--secondary); font-size: 10px; line-height: 1.7; }
-.footer-service-copy .footer-city-list { margin-top: 16px; color: var(--accent); font-size: 9px; font-weight: 600; letter-spacing: .04em; line-height: 1.75; }
+.footer-service-copy .footer-city-list { margin-top: 16px; color: var(--secondary); font-size: 9px; font-weight: 600; letter-spacing: .04em; line-height: 1.75; }
 .footer-service-neighborhoods { display: grid; grid-area: neighborhoods; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px clamp(22px, 3.5vw, 58px); }
-.footer-service-neighborhoods h3 { margin: 0 0 8px; color: var(--accent); font-family: "Montserrat", sans-serif; font-size: 9px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.footer-service-neighborhoods h3 { margin: 0 0 8px; color: var(--secondary); font-family: "Montserrat", sans-serif; font-size: 9px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
 .footer-service-neighborhoods p { margin: 0; color: var(--secondary); font-size: 10px; line-height: 1.8; }
 footer small { grid-column: 1 / -1; margin-top: 9px; padding-top: 9px; border-top: 1px solid rgb(239 233 223 / .14); color: var(--secondary); font-size: 10px; text-align: center; }
 
