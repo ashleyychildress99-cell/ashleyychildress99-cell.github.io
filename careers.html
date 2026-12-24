@@ -96,12 +96,11 @@
             <h3>Thank you for applying.</h3>
             <p>Your application has been submitted. We’ll be in touch if there’s a next step.</p>
           </div>
-          <form id="application-form" action="https://formsubmit.co/ashley@aecleaningco.com" method="post" accept-charset="UTF-8">
-            <input type="hidden" name="_subject" value="New AE Cleaning Co. applicant" />
-            <input type="hidden" name="_next" value="https://aecleaningco.com/careers.html?application=success#application-status" />
-            <input type="hidden" name="_url" value="https://aecleaningco.com/careers.html" />
-            <input type="hidden" name="_template" value="table" />
-            <input class="application-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <form id="application-form" action="https://api.web3forms.com/submit" method="post" accept-charset="UTF-8">
+            <input type="hidden" name="access_key" value="8a194447-18db-411d-a2a6-ab381bb8537c" />
+            <input type="hidden" name="subject" value="New AE Cleaning Co. applicant" />
+            <input type="hidden" name="redirect" value="https://aecleaningco.com/careers.html?application=success#application-status" />
+            <input class="application-honeypot" type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true" />
             <div class="application-errors" role="alert" hidden>Please review the highlighted fields below.</div>
             <div class="application-grid">
               <div class="application-field"><label for="applicant-name">Full name <span>(required)</span></label><input id="applicant-name" name="Full name" type="text" autocomplete="name" required aria-describedby="applicant-name-error" /><p class="application-error" id="applicant-name-error" hidden></p></div>
