@@ -105,8 +105,8 @@ h1 em, h2 em { color: var(--accent); font-weight: 500; }
 .cta { display: flex; align-items: center; justify-content: space-between; gap: 25px; min-height: 94px; padding: 20px 8%; background: var(--button-secondary); color: var(--heading); }
 .cta h2 { color: var(--heading); font-size: clamp(1.9rem, 3vw, 3.1rem); }
 .cta p { margin: 5px 0 0; color: var(--heading); }
-.button-light { border-color: var(--white); background: var(--white); color: var(--accent); }
-.button-light:hover { border-color: var(--white); background: var(--white); color: var(--accent); }
+.button-light { border: 2px solid #4B5548; background: var(--white); color: var(--accent); }
+.button-light:hover { border-color: #4B5548; background: var(--white); color: var(--accent); }
 
 footer { display: grid; grid-template-columns: 2.2fr 1fr 1.2fr 1fr; gap: 35px; padding: 27px 8% 14px; background: var(--heading); color: var(--secondary); font-size: 11px; }
 footer .brand { align-items: flex-start; margin-bottom: 14px; }

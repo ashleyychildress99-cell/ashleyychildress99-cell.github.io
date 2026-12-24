@@ -300,8 +300,8 @@ h2 em { color: var(--accent); font-weight: 500; }
 
 .cta-icon { width: 42px; height: 42px; fill: none; stroke: var(--heading); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.25; }
 
-.button-outline { border-color: var(--white); background: var(--white); color: var(--accent); min-width: 204px; }
-.button-outline:hover { border-color: var(--white); background: var(--white); color: var(--accent); }
+.button-outline { border: 2px solid #4B5548; background: var(--white); color: var(--accent); min-width: 204px; }
+.button-outline:hover { border-color: #4B5548; background: var(--white); color: var(--accent); }
 
 footer {
   display: grid;
