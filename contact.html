@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="messaging-widget.css?v=secondary-border-1" />
     <link rel="stylesheet" href="accessibility.css?v=color-2" />
       <link rel="stylesheet" href="footer.css?v=footer-1" />
+    <link rel="stylesheet" href="form-validation.css?v=1" />
   </head>
   <body class="contact-page">
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -27,7 +28,7 @@
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
         <a href="careers.html">Careers</a>
-        <a class="active" href="contact.html">Contact</a>
+        <a class="active" href="contact.html" aria-current="page">Contact</a>
       </nav>
       <a class="button button-small" href="#contact-form">Request a quote</a>
     </header>
@@ -54,23 +55,26 @@
           <input class="form-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <div class="form-grid">
             <p>
-              <label for="name">Name</label>
-              <input id="name" name="name" type="text" autocomplete="name" />
+              <label for="name">Name <span>(required)</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error" />
+              <span class="form-error" id="name-error" hidden></span>
             </p>
             <p>
-              <label for="company">Company</label>
+              <label for="company">Company <span>(optional)</span></label>
               <input id="company" name="company" type="text" autocomplete="organization" />
             </p>
             <p>
-              <label for="email">Email <span>(required)</span></label>
-              <input id="email" name="email" type="email" autocomplete="email" required />
+              <label for="email">Email <span>(optional)</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error" />
+              <span class="form-error" id="email-error" hidden></span>
             </p>
             <p>
               <label for="phone">Phone <span>(required)</span></label>
-              <input id="phone" name="phone" type="tel" autocomplete="tel" required />
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="phone-error" />
+              <span class="form-error" id="phone-error" hidden></span>
             </p>
             <p>
-              <label for="facility-type">Facility type</label>
+              <label for="facility-type">Facility type <span>(optional)</span></label>
               <select id="facility-type" name="facility type">
                 <option value="" selected>Select one (optional)</option>
                 <option>Office</option>
@@ -82,7 +86,7 @@
               </select>
             </p>
             <p>
-              <label for="city">City</label>
+              <label for="city">City <span>(optional)</span></label>
               <input id="city" name="city" type="text" autocomplete="address-level2" />
             </p>
             <p>
@@ -90,7 +94,7 @@
               <input id="square-footage" name="approximate square footage" type="number" min="0" inputmode="numeric" />
             </p>
             <p>
-              <label for="frequency">Desired cleaning frequency</label>
+              <label for="frequency">Desired cleaning frequency <span>(optional)</span></label>
               <select id="frequency" name="desired cleaning frequency">
                 <option value="" selected>Select one (optional)</option>
                 <option>Daily</option>
@@ -102,12 +106,12 @@
               </select>
             </p>
             <p class="field-wide">
-              <label for="message">Message / Tell us about your cleaning needs</label>
+              <label for="message">Message / Tell us about your cleaning needs <span>(optional)</span></label>
               <textarea id="message" name="message" rows="6"></textarea>
             </p>
           </div>
-          <button class="button" type="submit">Request a quote</button>
-        </form>
+            <button class="button" type="submit">Request a quote</button>
+          </form>
       </section>
 
       <section class="contact-content" aria-label="Contact details">
@@ -181,5 +185,6 @@
       <small>© 2026 AE Cleaning Co. All rights reserved.</small>
     </footer>
     <script src="script.js?v=messaging-2"></script>
+    <script src="form-validation.js?v=1"></script>
   </body>
 </html>

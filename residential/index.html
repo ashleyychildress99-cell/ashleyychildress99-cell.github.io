@@ -12,7 +12,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="residential.css?v=color-2" />
     <link rel="stylesheet" href="../accessibility.css?v=color-2" />
-      <link rel="stylesheet" href="../footer.css?v=footer-1" />
+    <link rel="stylesheet" href="../footer.css?v=footer-1" />
+    <link rel="stylesheet" href="../form-validation.css?v=1" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -20,10 +21,10 @@
       <a class="brand" href="../index.html" aria-label="AE Cleaning Co. home">
         <img src="../ae-cleaning-logo.png" alt="AE Cleaning Co." />
       </a>
-      <div class="header-actions">
+      <nav class="header-actions" aria-label="Residential navigation">
         <a class="header-phone" href="tel:+14694940470">(469) 494-0470</a>
         <a class="header-quote" href="#quote">Get a free quote</a>
-      </div>
+      </nav>
     </header>
 
     <main id="main-content" tabindex="-1">
@@ -185,27 +186,30 @@
 
           <div class="form-grid">
             <p>
-              <label for="residential-name">Name</label>
-              <input id="residential-name" name="name" type="text" autocomplete="name" />
+              <label for="residential-name">Name <span>(required)</span></label>
+              <input id="residential-name" name="name" type="text" autocomplete="name" required aria-describedby="residential-name-error" />
+              <span class="form-error" id="residential-name-error" hidden></span>
             </p>
             <p>
-              <label for="residential-email">Email <span>(required)</span></label>
-              <input id="residential-email" name="email" type="email" autocomplete="email" required />
+              <label for="residential-email">Email <span>(optional)</span></label>
+              <input id="residential-email" name="email" type="email" autocomplete="email" aria-describedby="residential-email-error" />
+              <span class="form-error" id="residential-email-error" hidden></span>
             </p>
             <p>
               <label for="residential-phone">Phone <span>(required)</span></label>
-              <input id="residential-phone" name="phone" type="tel" autocomplete="tel" required />
+              <input id="residential-phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="residential-phone-error" />
+              <span class="form-error" id="residential-phone-error" hidden></span>
             </p>
             <p>
-              <label for="residential-zip">ZIP code</label>
+              <label for="residential-zip">ZIP code <span>(optional)</span></label>
               <input id="residential-zip" name="zip code" type="text" inputmode="numeric" autocomplete="postal-code" />
             </p>
             <p>
-              <label for="residential-square-footage">Square footage</label>
+              <label for="residential-square-footage">Square footage <span>(optional)</span></label>
               <input id="residential-square-footage" name="square footage" type="number" min="0" inputmode="numeric" />
             </p>
             <p class="field-pair">
-              <label for="residential-bedrooms">Bedrooms</label>
+              <label for="residential-bedrooms">Bedrooms <span>(optional)</span></label>
               <select id="residential-bedrooms" name="bedrooms">
                 <option value="" selected>Select</option>
                 <option>1</option>
@@ -216,7 +220,7 @@
               </select>
             </p>
             <p class="field-pair">
-              <label for="residential-bathrooms">Bathrooms</label>
+              <label for="residential-bathrooms">Bathrooms <span>(optional)</span></label>
               <select id="residential-bathrooms" name="bathrooms">
                 <option value="" selected>Select</option>
                 <option>1</option>
@@ -226,7 +230,7 @@
               </select>
             </p>
             <p>
-              <label for="residential-cleaning-type">Cleaning type</label>
+              <label for="residential-cleaning-type">Cleaning type <span>(optional)</span></label>
               <select id="residential-cleaning-type" name="cleaning type">
                 <option value="" selected>Select</option>
                 <option>Standard cleaning</option>
@@ -236,7 +240,7 @@
               </select>
             </p>
             <p>
-              <label for="residential-frequency">Cleaning frequency</label>
+              <label for="residential-frequency">Cleaning frequency <span>(optional)</span></label>
               <select id="residential-frequency" name="cleaning frequency">
                 <option value="" selected>Select</option>
                 <option>One time</option>
@@ -247,7 +251,7 @@
               </select>
             </p>
             <p>
-              <label for="residential-condition">Home condition</label>
+              <label for="residential-condition">Home condition <span>(optional)</span></label>
               <select id="residential-condition" name="home condition">
                 <option value="" selected>Select</option>
                 <option>Light upkeep</option>
@@ -257,11 +261,11 @@
               </select>
             </p>
             <p class="field-wide">
-              <label for="residential-requests">Additional requests</label>
+              <label for="residential-requests">Additional requests <span>(optional)</span></label>
               <textarea id="residential-requests" name="additional requests" rows="5"></textarea>
             </p>
           </div>
-          <button class="button button-primary" type="submit">Get a free quote</button>
+          <button class="button button-primary" type="submit">Submit quote request</button>
         </form>
       </section>
     </main>
@@ -307,5 +311,6 @@
       </section>
       <small>© 2026 AE Cleaning Co. All rights reserved.</small>
     </footer>
+    <script src="../form-validation.js?v=1"></script>
   </body>
 </html>

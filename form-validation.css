@@ -1,0 +1,10 @@
+.form-error {
+  display: block;
+  margin-top: 8px;
+  color: #2B2B2B;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.form-error[hidden] { display: none; }

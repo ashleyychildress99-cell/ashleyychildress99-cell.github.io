@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="messaging-widget.css?v=secondary-border-1" />
     <link rel="stylesheet" href="accessibility.css?v=color-2" />
       <link rel="stylesheet" href="footer.css?v=footer-1" />
+    <link rel="stylesheet" href="form-validation.css?v=1" />
   </head>
   <body class="careers-page">
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -27,7 +28,7 @@
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
-        <a class="active" href="careers.html">Careers</a>
+        <a class="active" href="careers.html" aria-current="page">Careers</a>
         <a href="contact.html">Contact</a>
       </nav>
       <a class="button button-small" href="#application-form">Apply today</a>
@@ -104,13 +105,13 @@
             <div class="application-errors" role="alert" hidden>Please review the highlighted fields below.</div>
             <div class="application-grid">
               <div class="application-field"><label for="applicant-name">Full name <span>(required)</span></label><input id="applicant-name" name="Full name" type="text" autocomplete="name" required aria-describedby="applicant-name-error" /><p class="application-error" id="applicant-name-error" hidden></p></div>
-              <div class="application-field"><label for="applicant-email">Email <span>(required)</span></label><input id="applicant-email" name="email" type="email" autocomplete="email" required aria-describedby="applicant-email-error" /><p class="application-error" id="applicant-email-error" hidden></p></div>
+              <div class="application-field"><label for="applicant-email">Email <span>(optional)</span></label><input id="applicant-email" name="email" type="email" autocomplete="email" aria-describedby="applicant-email-error" /><p class="application-error" id="applicant-email-error" hidden></p></div>
               <div class="application-field"><label for="applicant-phone">Phone <span>(required)</span></label><input id="applicant-phone" name="Phone" type="tel" autocomplete="tel" required aria-describedby="applicant-phone-error" /><p class="application-error" id="applicant-phone-error" hidden></p></div>
-              <div class="application-field"><label for="applicant-city">City <span>(required)</span></label><input id="applicant-city" name="City" type="text" autocomplete="address-level2" required aria-describedby="applicant-city-error" /><p class="application-error" id="applicant-city-error" hidden></p></div>
-              <div class="application-field application-field-wide"><label for="applicant-experience">Cleaning experience <span>(required)</span></label><textarea id="applicant-experience" name="Cleaning experience" rows="3" required aria-describedby="applicant-experience-error"></textarea><p class="application-error" id="applicant-experience-error" hidden></p></div>
-              <div class="application-field application-field-wide"><label for="applicant-availability">Availability <span>(required)</span></label><input id="applicant-availability" name="Availability" type="text" required aria-describedby="applicant-availability-error" /><p class="application-error" id="applicant-availability-error" hidden></p></div>
-              <div class="application-field"><label for="applicant-insurance">Do you have general liability insurance? <span>(required)</span></label><select id="applicant-insurance" name="General liability insurance" required aria-describedby="applicant-insurance-error"><option value="">Select yes or no</option><option value="Yes">Yes</option><option value="No">No</option></select><p class="application-error" id="applicant-insurance-error" hidden></p></div>
-              <div class="application-field"><label for="applicant-transportation">Do you have reliable transportation? <span>(required)</span></label><select id="applicant-transportation" name="Reliable transportation" required aria-describedby="applicant-transportation-error"><option value="">Select yes or no</option><option value="Yes">Yes</option><option value="No">No</option></select><p class="application-error" id="applicant-transportation-error" hidden></p></div>
+              <div class="application-field"><label for="applicant-city">City <span>(optional)</span></label><input id="applicant-city" name="City" type="text" autocomplete="address-level2" /></div>
+              <div class="application-field application-field-wide"><label for="applicant-experience">Cleaning experience <span>(optional)</span></label><textarea id="applicant-experience" name="Cleaning experience" rows="3"></textarea></div>
+              <div class="application-field application-field-wide"><label for="applicant-availability">Availability <span>(optional)</span></label><input id="applicant-availability" name="Availability" type="text" /></div>
+              <div class="application-field"><label for="applicant-insurance">Do you have general liability insurance? <span>(optional)</span></label><select id="applicant-insurance" name="General liability insurance"><option value="">Select yes or no</option><option value="Yes">Yes</option><option value="No">No</option></select></div>
+              <div class="application-field"><label for="applicant-transportation">Do you have reliable transportation? <span>(optional)</span></label><select id="applicant-transportation" name="Reliable transportation"><option value="">Select yes or no</option><option value="Yes">Yes</option><option value="No">No</option></select></div>
               <div class="application-field application-field-wide"><label for="applicant-message">Message <span>(optional)</span></label><textarea id="applicant-message" name="Message" rows="4"></textarea></div>
             </div>
             <button class="button" type="submit">Submit application</button>
@@ -161,6 +162,7 @@
       <small>© 2026 AE Cleaning Co. All rights reserved.</small>
     </footer>
     <script src="script.js?v=messaging-2"></script>
-    <script src="application.js?v=1"></script>
+    <script src="application.js?v=2"></script>
+    <script src="form-validation.js?v=1"></script>
   </body>
 </html>
