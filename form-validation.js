@@ -23,8 +23,8 @@
       } else if (field === phone && value) {
         const match = value.match(/^(\+?[0-9 ().-]+?)(?:\s*(?:ext\.?|x)\s*\d{1,8})?$/i);
         const digits = match ? match[1].replace(/\D/g, '') : '';
-        if (!match || digits.length < 7 || digits.length > 15) {
-          message = 'Please enter a valid phone number with 7 to 15 digits, plus an optional extension.';
+        if (!match || digits.length < 10 || digits.length > 15) {
+          message = 'Please enter a valid phone number with 10 to 15 digits, plus an optional extension.';
         }
       } else if (field.type === 'number' && !field.validity.valid) {
         message = 'Please enter a valid, non-negative number.';
