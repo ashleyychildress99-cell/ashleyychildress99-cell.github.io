@@ -1,0 +1,39 @@
+/* Shared commercial footer: the homepage layout, used consistently site-wide. */
+.site-footer { display: grid; grid-template-columns: 1.55fr .72fr .72fr 1.4fr auto; align-items: stretch; gap: clamp(24px, 4vw, 74px); padding: 34px clamp(24px, 8vw, 136px) 13px; background: #2B2B2B; color: #EFE9DF; font-family: "Montserrat", sans-serif; font-size: 11px; }
+.site-footer .footer-brand { grid-column: auto; }
+.site-footer .brand { display: inline-flex; align-items: flex-start; margin: 0; line-height: 1; }
+.site-footer .brand-logo { display: block; width: 112px; height: 78px; object-fit: contain; filter: invert(1); transform: scale(3); transform-origin: center; }
+.site-footer .footer-brand p { max-width: 225px; margin: 16px 0 0; color: #EFE9DF; font-size: 10px; line-height: 1.6; }
+.site-footer .footer-links, .site-footer address { display: flex; flex-direction: column; align-items: flex-start; gap: 7px; padding-top: 12px; font-style: normal; }
+.site-footer a { color: inherit; text-decoration: none; transition: color .2s ease; }
+.site-footer a:hover { color: #FFFFFF; }
+.site-footer .socials { display: flex; align-items: center; align-self: center; gap: 19px; color: #FFFFFF; font-size: 17px; font-weight: 600; }
+.site-footer .socials .social-icon { margin: 0; color: #FFFFFF; font-size: 22px; font-weight: 400; }
+.site-footer .footer-service-area { display: grid; grid-column: 1 / -1; grid-template-columns: minmax(210px, .85fr) minmax(0, 2.15fr); grid-template-areas: "copy neighborhoods"; gap: clamp(30px, 5vw, 84px); margin-top: 10px; padding-top: 20px; border-top: 1px solid rgb(239 233 223 / .14); }
+.site-footer .footer-service-copy { grid-area: copy; }
+.site-footer .footer-service-copy h2 { margin: 0 0 10px; color: #FFFFFF; font-family: "Cormorant Garamond", serif; font-size: clamp(1.85rem, 2.4vw, 2.6rem); font-weight: 500; letter-spacing: -.04em; line-height: 1; }
+.site-footer .footer-service-copy p { max-width: 335px; margin: 0; color: #EFE9DF; font-size: 10px; line-height: 1.7; }
+.site-footer .footer-service-copy .footer-city-list { margin-top: 16px; font-size: 9px; font-weight: 600; letter-spacing: .04em; line-height: 1.75; }
+.site-footer .footer-service-neighborhoods { display: grid; grid-area: neighborhoods; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px clamp(22px, 3.5vw, 58px); }
+.site-footer .footer-service-neighborhoods .footer-city-name { display: block; margin: 0 0 8px; color: #EFE9DF; font-family: "Montserrat", sans-serif; font-size: 9px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.site-footer .footer-service-neighborhoods p { margin: 0; color: #EFE9DF; font-size: 10px; line-height: 1.8; }
+.site-footer small { grid-column: 1 / -1; margin-top: 9px; padding-top: 9px; border-top: 1px solid rgb(239 233 223 / .14); color: #EFE9DF; font-size: 10px; text-align: center; }
+.site-footer a:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 3px; }
+@media (max-width: 900px) {
+  .site-footer { grid-template-columns: 1.6fr 1fr 1fr; }
+  .site-footer address { grid-column: 2 / 4; }
+  .site-footer .socials { grid-column: 3; grid-row: 1; }
+  .site-footer .footer-service-area { grid-template-columns: 1fr; grid-template-areas: "copy" "neighborhoods"; gap: 28px; }
+  .site-footer .footer-service-neighborhoods { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .site-footer { grid-template-columns: 1fr 1fr; gap: 28px; }
+  .site-footer .footer-brand { grid-column: 1 / -1; }
+  .site-footer address { grid-column: auto; }
+  .site-footer .socials { grid-column: 2; grid-row: 2; align-self: start; justify-self: end; }
+}
+@media (max-width: 430px) {
+  .site-footer { grid-template-columns: 1fr; }
+  .site-footer .socials { grid-column: auto; grid-row: auto; justify-self: start; }
+  .site-footer .footer-service-neighborhoods { grid-template-columns: 1fr; }
+}

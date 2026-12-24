@@ -11,8 +11,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="careers.css?v=secondary-border-1" />
+    <link rel="stylesheet" href="application.css?v=1" />
     <link rel="stylesheet" href="messaging-widget.css?v=secondary-border-1" />
     <link rel="stylesheet" href="accessibility.css?v=color-2" />
+      <link rel="stylesheet" href="footer.css?v=footer-1" />
   </head>
   <body class="careers-page">
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -28,7 +30,7 @@
         <a class="active" href="careers.html">Careers</a>
         <a href="contact.html">Contact</a>
       </nav>
-      <a class="button button-small" href="contact.html">Apply today</a>
+      <a class="button button-small" href="#application-form">Apply today</a>
     </header>
 
     <main id="main-content" tabindex="-1">
@@ -38,7 +40,7 @@
         <i class="rule" aria-hidden="true"></i>
         <h2>Join a team that<br />takes pride in exceptional work.</h2>
         <p>At AE Cleaning Co., our people are the heart of everything we do. We believe great service starts with a team that is respected, supported, and empowered to do their best.</p>
-        <a class="button button-outline" href="contact.html">Apply today <span>→</span></a>
+        <a class="button button-outline" href="#application-form">Apply today <span>→</span></a>
       </section>
 
       <section class="principles" aria-labelledby="principles-heading">
@@ -80,13 +82,48 @@
       <section class="apply-cta" id="apply" aria-labelledby="apply-heading">
         <h2 id="apply-heading">We’re building more than a cleaning company.<br /><em>We’re building a team people are proud to be part of.</em></h2>
         <i class="rule" aria-hidden="true"></i>
-        <div><a class="button" href="contact.html">Apply today</a><span>or</span><a class="text-link" href="contact.html">Contact us</a></div>
+        <div><a class="button" href="#application-form">Apply today</a><span>or</span><a class="text-link" href="contact.html">Contact us</a></div>
+      </section>
+      <section class="application-section" aria-labelledby="application-heading">
+        <div class="application-intro">
+          <p class="eyebrow">Careers</p>
+          <h2 id="application-heading">Apply to join our team.</h2>
+          <p>Tell us a little about yourself. Fields marked required must be completed.</p>
+        </div>
+        <div class="application-panel">
+          <div class="application-success" id="application-status" role="status" tabindex="-1" hidden>
+            <h3>Thank you for applying.</h3>
+            <p>Your application has been submitted. We’ll be in touch if there’s a next step.</p>
+          </div>
+          <form id="application-form" action="https://formsubmit.co/ashley@aecleaningco.com" method="post" accept-charset="UTF-8">
+            <input type="hidden" name="_subject" value="New AE Cleaning Co. applicant" />
+            <input type="hidden" name="_next" value="https://aecleaningco.com/careers.html?application=success#application-status" />
+            <input type="hidden" name="_url" value="https://aecleaningco.com/careers.html" />
+            <input type="hidden" name="_template" value="table" />
+            <input class="application-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="application-errors" role="alert" hidden>Please review the highlighted fields below.</div>
+            <div class="application-grid">
+              <div class="application-field"><label for="applicant-name">Full name <span>(required)</span></label><input id="applicant-name" name="Full name" type="text" autocomplete="name" required aria-describedby="applicant-name-error" /><p class="application-error" id="applicant-name-error" hidden></p></div>
+              <div class="application-field"><label for="applicant-email">Email <span>(required)</span></label><input id="applicant-email" name="email" type="email" autocomplete="email" required aria-describedby="applicant-email-error" /><p class="application-error" id="applicant-email-error" hidden></p></div>
+              <div class="application-field"><label for="applicant-phone">Phone <span>(required)</span></label><input id="applicant-phone" name="Phone" type="tel" autocomplete="tel" required aria-describedby="applicant-phone-error" /><p class="application-error" id="applicant-phone-error" hidden></p></div>
+              <div class="application-field"><label for="applicant-city">City <span>(required)</span></label><input id="applicant-city" name="City" type="text" autocomplete="address-level2" required aria-describedby="applicant-city-error" /><p class="application-error" id="applicant-city-error" hidden></p></div>
+              <div class="application-field application-field-wide"><label for="applicant-experience">Cleaning experience <span>(required)</span></label><textarea id="applicant-experience" name="Cleaning experience" rows="3" required aria-describedby="applicant-experience-error"></textarea><p class="application-error" id="applicant-experience-error" hidden></p></div>
+              <div class="application-field application-field-wide"><label for="applicant-availability">Availability <span>(required)</span></label><input id="applicant-availability" name="Availability" type="text" required aria-describedby="applicant-availability-error" /><p class="application-error" id="applicant-availability-error" hidden></p></div>
+              <div class="application-field"><label for="applicant-insurance">Do you have general liability insurance? <span>(required)</span></label><select id="applicant-insurance" name="General liability insurance" required aria-describedby="applicant-insurance-error"><option value="">Select yes or no</option><option value="Yes">Yes</option><option value="No">No</option></select><p class="application-error" id="applicant-insurance-error" hidden></p></div>
+              <div class="application-field"><label for="applicant-transportation">Do you have reliable transportation? <span>(required)</span></label><select id="applicant-transportation" name="Reliable transportation" required aria-describedby="applicant-transportation-error"><option value="">Select yes or no</option><option value="Yes">Yes</option><option value="No">No</option></select><p class="application-error" id="applicant-transportation-error" hidden></p></div>
+              <div class="application-field application-field-wide"><label for="applicant-message">Message <span>(optional)</span></label><textarea id="applicant-message" name="Message" rows="4"></textarea></div>
+            </div>
+            <button class="button" type="submit">Submit application</button>
+          </form>
+        </div>
       </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
       <div class="footer-brand">
-        <a class="brand" href="index.html" aria-label="AE Cleaning Co. home"><img class="brand-logo" src="ae-cleaning-logo.png" alt="" /></a>
+        <a class="brand" href="index.html" aria-label="AE Cleaning Co. home">
+          <img class="brand-logo" src="ae-cleaning-logo.png" alt="" />
+        </a>
         <p>Professional commercial cleaning and janitorial services throughout the Dallas–Fort Worth Metroplex.</p>
       </div>
       <div class="footer-links">
@@ -98,19 +135,32 @@
         <a href="careers.html">Careers</a>
         <a href="contact.html">Contact</a>
         <a href="residential/">Residential Cleaning</a>
+        <a href="index.html">Commercial Cleaning</a>
       </div>
       <address>
         <a href="tel:+14694940470">(469) 494-0470</a>
         <a href="mailto:info@aecleaningco.com">info@aecleaningco.com</a>
         <span>Dallas, Texas</span>
       </address>
-      <div class="socials" aria-label="Social media"><span aria-label="LinkedIn">in</span><a class="social-icon" href="https://www.instagram.com/ae.cleaningco/" aria-label="Instagram: @ae.cleaningco" target="_blank" rel="noopener noreferrer">◎</a></div>
+      <div class="socials" aria-label="Social media">
+        <a class="social-icon" href="https://www.instagram.com/ae.cleaningco/" aria-label="Instagram: @ae.cleaningco" target="_blank" rel="noopener noreferrer">◎</a>
+      </div>
       <section class="footer-service-area" aria-labelledby="serving-heading">
-        <div class="footer-service-copy"><h2 id="serving-heading">Proudly Serving</h2><p>Commercial cleaning and janitorial services throughout the Dallas–Fort Worth Metroplex.</p><p class="footer-city-list">Dallas • Fort Worth • Plano • Frisco • Irving • Richardson • Addison • Carrollton • Farmers Branch • McKinney</p></div>
-        <div class="footer-service-neighborhoods"><section><h3>Dallas</h3><p>Downtown Dallas<br />Uptown<br />Design District<br />Deep Ellum<br />Oak Lawn</p></section><section><h3>Plano</h3><p>Legacy West<br />Granite Park</p></section><section><h3>Irving</h3><p>Las Colinas</p></section><section><h3>Frisco</h3><p>Hall Park<br />The Star District</p></section></div>
+        <div class="footer-service-copy">
+          <h2 id="serving-heading">Proudly Serving</h2>
+          <p>Commercial cleaning and janitorial services throughout the Dallas–Fort Worth Metroplex.</p>
+          <p class="footer-city-list">Dallas • Fort Worth • Plano • Frisco • Irving • Richardson • Addison • Carrollton • Farmers Branch • McKinney</p>
+        </div>
+        <div class="footer-service-neighborhoods">
+          <div><span class="footer-city-name">Dallas</span><p>Downtown Dallas<br />Uptown<br />Design District<br />Deep Ellum<br />Oak Lawn</p></div>
+          <div><span class="footer-city-name">Plano</span><p>Legacy West<br />Granite Park</p></div>
+          <div><span class="footer-city-name">Irving</span><p>Las Colinas</p></div>
+          <div><span class="footer-city-name">Frisco</span><p>Hall Park<br />The Star District</p></div>
+        </div>
       </section>
       <small>© 2026 AE Cleaning Co. All rights reserved.</small>
     </footer>
     <script src="script.js?v=messaging-2"></script>
+    <script src="application.js?v=1"></script>
   </body>
 </html>

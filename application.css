@@ -1,0 +1,24 @@
+.application-section { display: grid; grid-template-columns: minmax(220px, .7fr) minmax(0, 1.3fr); gap: clamp(32px, 6vw, 90px); padding: clamp(40px, 5vw, 78px) clamp(24px, 7.2vw, 118px); background: var(--background); }
+.application-intro { max-width: 440px; }
+.application-intro h2 { font-size: clamp(2.4rem, 3.6vw, 4rem); }
+.application-intro > p:not(.eyebrow) { margin-top: 24px; color: var(--body); font-size: 13px; line-height: 1.8; }
+.application-panel { min-width: 0; padding: clamp(26px, 4vw, 52px); background: var(--white); }
+.application-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.application-field { min-width: 0; }
+.application-field-wide { grid-column: 1 / -1; }
+.application-field label { display: block; margin: 0 0 8px; color: var(--heading); font-size: 12px; font-weight: 600; line-height: 1.5; }
+.application-field label span { color: var(--body); font-size: 11px; font-weight: 500; }
+.application-field input, .application-field select, .application-field textarea { display: block; width: 100%; min-height: 48px; padding: 10px 12px; border: 1px solid #556B4F; border-radius: 0; background: var(--white); color: var(--heading); font: inherit; font-size: 14px; line-height: 1.5; }
+.application-field textarea { resize: vertical; }
+.application-field input:focus-visible, .application-field select:focus-visible, .application-field textarea:focus-visible { outline: 3px solid #556B4F; outline-offset: 2px; }
+.application-field [aria-invalid="true"] { border: 2px solid var(--heading); }
+.application-error, .application-errors { margin: 8px 0 0; color: var(--heading); font-size: 12px; font-weight: 600; line-height: 1.5; }
+.application-errors { margin: 0 0 22px; }
+.application-error[hidden], .application-errors[hidden], .application-success[hidden] { display: none; }
+.application-panel form > .button { margin-top: 28px; cursor: pointer; }
+.application-honeypot { display: none; }
+.application-success { margin-bottom: 24px; color: var(--heading); }
+.application-success h3 { margin: 0 0 8px; font-family: "Cormorant Garamond", serif; font-size: 2rem; font-weight: 500; }
+.application-success p { margin: 0; }
+@media (max-width: 700px) { .application-section { grid-template-columns: 1fr; gap: 24px; padding: 46px 9%; } }
+@media (max-width: 500px) { .application-grid { grid-template-columns: 1fr; } .application-field-wide { grid-column: auto; } }
