@@ -61,8 +61,8 @@ h2 em { color: var(--accent); font-weight: 500; }
 .button:hover { border-color: var(--button-primary-hover); background: var(--button-primary-hover); }
 .button span { font-size: 17px; line-height: 1; }
 .button-small { min-height: 46px; padding: 13px 22px; white-space: nowrap; }
-.button-outline { border-color: var(--button-secondary); background: var(--button-secondary); color: var(--heading); }
-.button-outline:hover { border-color: var(--button-secondary-hover); background: var(--button-secondary-hover); color: var(--heading); }
+.button-outline { padding: 13px 24px; border: 2px solid #4B5548; background: var(--button-secondary); color: var(--heading); }
+.button-outline:hover { border-color: #4B5548; background: var(--button-secondary-hover); color: var(--heading); }
 .menu-toggle { display: none; }
 
 .eyebrow { margin: 0 0 14px; color: var(--accent); font-size: 10px; font-weight: 600; letter-spacing: .15em; line-height: 1.4; text-transform: uppercase; }

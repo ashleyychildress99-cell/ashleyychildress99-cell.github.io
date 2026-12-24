@@ -65,7 +65,8 @@
 }
 
 .messaging-widget__form-link {
-  border-color: var(--button-secondary, #A8B5A0);
+  padding: 9px 13px;
+  border: 2px solid #4B5548;
   background: var(--button-secondary, #A8B5A0);
   color: var(--heading, #2B2B2B);
 }
@@ -78,7 +79,7 @@
 }
 
 .messaging-widget__form-link:hover {
-  border-color: var(--button-secondary-hover, #94A58A);
+  border-color: #4B5548;
   background: var(--button-secondary-hover, #94A58A);
   color: var(--heading, #2B2B2B);
 }

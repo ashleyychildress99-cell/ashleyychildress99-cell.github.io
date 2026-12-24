@@ -60,8 +60,8 @@ h2 { font-size: clamp(2.35rem, 3.75vw, 4.4rem); }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 14px 25px; border: 1px solid var(--button-primary); background: var(--button-primary); color: var(--white); font-family: "Montserrat", sans-serif; font-size: 10px; font-weight: 600; letter-spacing: .14em; line-height: 1.2; text-align: center; text-transform: uppercase; transition: background .2s ease, border-color .2s ease, color .2s ease; }
 .button:hover { border-color: var(--button-primary-hover); background: var(--button-primary-hover); }
 .button-small { min-height: 46px; padding: 13px 22px; white-space: nowrap; }
-.button-outline { border-color: var(--button-secondary); background: var(--button-secondary); color: var(--heading); }
-.button-outline:hover { border-color: var(--button-secondary-hover); background: var(--button-secondary-hover); color: var(--heading); }
+.button-outline { padding: 13px 24px; border: 2px solid #4B5548; background: var(--button-secondary); color: var(--heading); }
+.button-outline:hover { border-color: #4B5548; background: var(--button-secondary-hover); color: var(--heading); }
 .menu-toggle { display: none; }
 
 .eyebrow { margin: 0 0 14px; color: var(--accent); font-size: 10px; font-weight: 600; letter-spacing: .15em; line-height: 1.4; text-transform: uppercase; }
